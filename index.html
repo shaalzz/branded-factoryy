@@ -14,7 +14,6 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
         rel="stylesheet">
@@ -49,7 +48,6 @@
         </div>
     </header>
 
-
     <!-- Mobile Menu Overlay -->
     <div class="mobile-menu">
         <a href="#home">Home</a>
@@ -60,10 +58,8 @@
         <a href="#lead-form">Enquiry</a>
     </div>
 
-
     <!-- Home Section -->
     <section id="home" class="hero">
-
         <div class="hero-content">
 
             <h1 class="fade-in">
@@ -75,7 +71,6 @@
             </p>
 
             <div class="hero-buttons fade-in delay-2">
-
                 <a href="#new-arrivals" class="btn btn-primary">
                     Shop New Arrivals
                 </a>
@@ -83,23 +78,18 @@
                 <a href="#products" class="btn btn-secondary">
                     View All Products
                 </a>
-
             </div>
 
         </div>
-
     </section>
-
 
     <!-- Offer Strip -->
     <div class="offer-strip">
         <p>🔥 Flat 20% off on first order | 🚚 Free shipping over ₹999</p>
     </div>
 
-
     <!-- New Arrivals Section -->
     <section id="new-arrivals" class="section">
-
         <div class="container">
 
             <h2 class="section-title">New Arrivals</h2>
@@ -109,13 +99,10 @@
             </div>
 
         </div>
-
     </section>
-
 
     <!-- Product Categories Section -->
     <section id="categories" class="section bg-light">
-
         <div class="container">
 
             <h2 class="section-title">Shop by Category</h2>
@@ -153,15 +140,11 @@
                 </div>
 
             </div>
-
         </div>
-
     </section>
-
 
     <!-- Products Section -->
     <section id="products" class="section">
-
         <div class="container">
 
             <h2 class="section-title">All Products</h2>
@@ -177,41 +160,22 @@
                 </div>
 
                 <div class="filter-buttons">
-
-                    <button class="filter-btn active" data-filter="All">
-                        All
-                    </button>
-
-                    <button class="filter-btn" data-filter="Formals">
-                        Formals
-                    </button>
-
-                    <button class="filter-btn" data-filter="Casuals">
-                        Casuals
-                    </button>
-
-                    <button class="filter-btn" data-filter="Western">
-                        Western
-                    </button>
-
-                    <button class="filter-btn" data-filter="Ethnic">
-                        Ethnic
-                    </button>
-
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Formals">Formals</button>
+                    <button class="filter-btn" data-filter="Casuals">Casuals</button>
+                    <button class="filter-btn" data-filter="Western">Western</button>
+                    <button class="filter-btn" data-filter="Ethnic">Ethnic</button>
                 </div>
 
                 <div class="sort-box">
-
                     <select id="sort-select">
                         <option value="default">Sort by</option>
                         <option value="price-low">Price: Low to High</option>
                         <option value="price-high">Price: High to Low</option>
                     </select>
-
                 </div>
 
             </div>
-
 
             <!-- Product Grid -->
             <div class="product-grid" id="main-product-grid">
@@ -223,13 +187,10 @@
             </div>
 
         </div>
-
     </section>
-
 
     <!-- About Section -->
     <section id="about" class="section bg-light">
-
         <div class="container about-container">
 
             <div class="about-text">
@@ -274,26 +235,20 @@
                     </div>
 
                 </div>
-
             </div>
 
             <div class="about-image">
-
                 <img
                     src="img/about.png"
                     alt="About Branded Factory"
                     style="border-radius: 10px; box-shadow: var(--shadow); width: 100%; height: 100%; object-fit: cover;">
-
             </div>
 
         </div>
-
     </section>
-
 
     <!-- Contact Section -->
     <section id="contact" class="section">
-
         <div class="container">
 
             <h2 class="section-title">Contact Us</h2>
@@ -311,10 +266,7 @@
 
                     <div class="contact-item">
                         <h3>WhatsApp</h3>
-                        <a
-                            href="https://wa.me/919876543210"
-                            target="_blank"
-                            rel="noopener noreferrer">
+                        <a href="https://wa.me/919876543210" target="_blank">
                             Chat on WhatsApp
                         </a>
                     </div>
@@ -336,9 +288,7 @@
 
                 </div>
 
-
                 <div class="map-placeholder">
-
                     <iframe
                         width="100%"
                         height="100%"
@@ -348,38 +298,34 @@
                         marginwidth="0"
                         src="https://maps.google.com/maps?q=49%2C%20Kolathur%20High%20Rd%2C%20Velavan%20Nagar%2C%20Kolathur%2C%20Tiruvallur%2C%20Chennai%2C%20Tamil%20Nadu%20600099&t=&z=15&ie=UTF8&iwloc=&output=embed">
                     </iframe>
-
                 </div>
 
             </div>
-
         </div>
-
     </section>
 
-
-    <!-- Lead Form Section - Netlify Forms Integration -->
+    <!-- Enquiry Form Section -->
     <section id="lead-form" class="section bg-dark text-white">
-
         <div class="container">
 
             <h2 class="section-title text-white">
                 Enquiry / Lead Form
             </h2>
 
+            <!-- Netlify Forms Configuration -->
             <form
                 id="enquiry-form"
                 class="lead-form"
                 name="enquiry"
                 method="POST"
+                action="/success.html"
                 data-netlify="true"
-                netlify-honeypot="bot-field"
-            >
+                netlify-honeypot="bot-field">
 
-                <!-- Netlify Form Identification -->
+                <!-- Required hidden Netlify field -->
                 <input type="hidden" name="form-name" value="enquiry">
 
-                <!-- Spam Protection -->
+                <!-- Spam protection -->
                 <p hidden>
                     <label>
                         Don't fill this out:
@@ -387,25 +333,18 @@
                     </label>
                 </p>
 
-
                 <div class="form-group">
-
                     <label for="name">Full Name *</label>
-
                     <input
                         type="text"
                         id="name"
                         name="name"
                         required
                         placeholder="John Doe">
-
                 </div>
 
-
                 <div class="form-group">
-
                     <label for="mobile">Mobile Number *</label>
-
                     <input
                         type="tel"
                         id="mobile"
@@ -413,74 +352,51 @@
                         required
                         placeholder="9876543210"
                         pattern="[0-9]{10}">
-
                 </div>
 
-
                 <div class="form-group">
-
                     <label for="email">Email (Optional)</label>
-
                     <input
                         type="email"
                         id="email"
                         name="email"
                         placeholder="john@example.com">
-
                 </div>
 
-
                 <div class="form-group">
-
                     <label for="category">Preferred Category</label>
-
                     <select id="category" name="category">
-
                         <option value="Formals">Formals</option>
                         <option value="Casuals">Casuals</option>
                         <option value="Western">Western</option>
                         <option value="Ethnic">Ethnic</option>
                         <option value="Others">Others</option>
-
                     </select>
-
                 </div>
 
-
                 <div class="form-group full-width">
-
-                    <label for="message">
-                        Message / Requirements
-                    </label>
-
+                    <label for="message">Message / Requirements</label>
                     <textarea
                         id="message"
                         name="message"
                         rows="4"
                         placeholder="Tell us what you are looking for..."></textarea>
-
                 </div>
-
 
                 <button type="submit" class="btn btn-primary full-width">
                     Send Enquiry
                 </button>
 
             </form>
-
         </div>
-
     </section>
-
 
     <!-- Footer -->
     <footer>
-
         <div class="container footer-content">
 
             <p>
-                © <span id="year"></span> Branded Factory.
-                All Rights Reserved.
+                © <span id="year"></span> Branded Factory. All Rights Reserved.
             </p>
 
             <div class="footer-links">
@@ -494,16 +410,14 @@
             </p>
 
         </div>
-
     </footer>
-
 
     <!-- Product Modal -->
     <div id="product-modal" class="modal">
 
         <div class="modal-content">
 
-            <span class="close-modal">×</span>
+            <span class="close-modal">&times;</span>
 
             <div class="modal-body">
 
@@ -526,36 +440,28 @@
                     </p>
 
                     <div class="modal-sizes">
-
                         <strong>Available Sizes:</strong>
 
                         <div id="modal-sizes-list" class="sizes-container">
                             <!-- Sizes injected here -->
                         </div>
-
                     </div>
 
                     <a
                         href="#"
                         id="modal-whatsapp-btn"
                         class="btn btn-whatsapp"
-                        target="_blank"
-                        rel="noopener noreferrer">
+                        target="_blank">
                         Order on WhatsApp
                     </a>
 
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 
     <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
