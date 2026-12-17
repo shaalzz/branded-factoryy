@@ -1,0 +1,561 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Branded Factory - Premium Men's Wear Catalog. Shop the latest trends in men's fashion.">
+
+    <title>Branded Factory | Premium Men's Wear</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+
+            <div class="logo">Branded Factory</div>
+
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#lead-form" class="btn-nav">Enquiry</a>
+            </nav>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#lead-form">Enquiry</a>
+    </div>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1 class="fade-in">
+                Branded Factory – Men’s Wear Catalog
+            </h1>
+
+            <p class="fade-in delay-1">
+                Premium quality branded menswear for the modern gentleman.
+            </p>
+
+            <div class="hero-buttons fade-in delay-2">
+
+                <a href="#new-arrivals" class="btn btn-primary">
+                    Shop New Arrivals
+                </a>
+
+                <a href="#products" class="btn btn-secondary">
+                    View All Products
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Offer Strip -->
+    <div class="offer-strip">
+        <p>🔥 Flat 20% off on first order | 🚚 Free shipping over ₹999</p>
+    </div>
+
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">New Arrivals</h2>
+
+            <div class="product-grid" id="new-arrivals-grid">
+                <!-- New arrivals injected by JavaScript -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Product Categories Section -->
+    <section id="categories" class="section bg-light">
+
+        <div class="container">
+
+            <h2 class="section-title">Shop by Category</h2>
+
+            <div class="categories-grid">
+
+                <div class="category-card" data-category="Formals">
+                    <div class="cat-icon">👔</div>
+                    <h3>Formals</h3>
+                    <p>Sharp & Professional</p>
+                </div>
+
+                <div class="category-card" data-category="Casuals">
+                    <div class="cat-icon">👕</div>
+                    <h3>Casuals</h3>
+                    <p>Relaxed & Trendy</p>
+                </div>
+
+                <div class="category-card" data-category="Western">
+                    <div class="cat-icon">👖</div>
+                    <h3>Western</h3>
+                    <p>Modern Styles</p>
+                </div>
+
+                <div class="category-card" data-category="Ethnic">
+                    <div class="cat-icon">👘</div>
+                    <h3>Ethnic</h3>
+                    <p>Traditional Wear</p>
+                </div>
+
+                <div class="category-card" data-category="Accessories">
+                    <div class="cat-icon">🕶️</div>
+                    <h3>Accessories</h3>
+                    <p>Complete the Look</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">All Products</h2>
+
+            <!-- Filters & Controls -->
+            <div class="catalog-controls">
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Search products...">
+                </div>
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active" data-filter="All">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="Formals">
+                        Formals
+                    </button>
+
+                    <button class="filter-btn" data-filter="Casuals">
+                        Casuals
+                    </button>
+
+                    <button class="filter-btn" data-filter="Western">
+                        Western
+                    </button>
+
+                    <button class="filter-btn" data-filter="Ethnic">
+                        Ethnic
+                    </button>
+
+                </div>
+
+                <div class="sort-box">
+
+                    <select id="sort-select">
+                        <option value="default">Sort by</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="main-product-grid">
+                <!-- Products injected by JavaScript -->
+            </div>
+
+            <div id="no-results" class="no-results hidden">
+                No products found matching your criteria.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section bg-light">
+
+        <div class="container about-container">
+
+            <div class="about-text">
+
+                <h2 class="section-title text-left">
+                    About Branded Factory
+                </h2>
+
+                <p>
+                    Welcome to Branded Factory, your ultimate destination
+                    for premium men's fashion. We believe that style is a
+                    way to say who you are without having to speak.
+                </p>
+
+                <p>
+                    Our collection is curated for the modern man who values
+                    quality, comfort, and elegance. From sharp formals to
+                    laid-back casuals, we have something for every occasion.
+                </p>
+
+                <ul class="about-list">
+                    <li>✅ 100% Original Branded Products</li>
+                    <li>✅ Size Options from S to XXL</li>
+                    <li>✅ Pan-India Shipping</li>
+                </ul>
+
+                <div class="stats-row">
+
+                    <div class="stat-item">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label">Premium Brands</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-num">1000+</span>
+                        <span class="stat-label">Products</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-image">
+
+                <img
+                    src="img/about.png"
+                    alt="About Branded Factory"
+                    style="border-radius: 10px; box-shadow: var(--shadow); width: 100%; height: 100%; object-fit: cover;">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Contact Us</h2>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <a href="tel:+919876543210">
+                            +91 98765 43210
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>WhatsApp</h3>
+                        <a
+                            href="https://wa.me/919876543210"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:info@brandedfactory.com">
+                            info@brandedfactory.com
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>
+                            49, Kolathur High Rd, Velavan Nagar, Kolathur,
+                            Tiruvallur, Chennai, Tamil Nadu 600099
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="map-placeholder">
+
+                    <iframe
+                        width="100%"
+                        height="100%"
+                        frameborder="0"
+                        scrolling="no"
+                        marginheight="0"
+                        marginwidth="0"
+                        src="https://maps.google.com/maps?q=49%2C%20Kolathur%20High%20Rd%2C%20Velavan%20Nagar%2C%20Kolathur%2C%20Tiruvallur%2C%20Chennai%2C%20Tamil%20Nadu%20600099&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Lead Form Section - Netlify Forms Integration -->
+    <section id="lead-form" class="section bg-dark text-white">
+
+        <div class="container">
+
+            <h2 class="section-title text-white">
+                Enquiry / Lead Form
+            </h2>
+
+            <form
+                id="enquiry-form"
+                class="lead-form"
+                name="enquiry"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+            >
+
+                <!-- Netlify Form Identification -->
+                <input type="hidden" name="form-name" value="enquiry">
+
+                <!-- Spam Protection -->
+                <p hidden>
+                    <label>
+                        Don't fill this out:
+                        <input name="bot-field">
+                    </label>
+                </p>
+
+
+                <div class="form-group">
+
+                    <label for="name">Full Name *</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                        placeholder="John Doe">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="mobile">Mobile Number *</label>
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        name="mobile"
+                        required
+                        placeholder="9876543210"
+                        pattern="[0-9]{10}">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email (Optional)</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="john@example.com">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="category">Preferred Category</label>
+
+                    <select id="category" name="category">
+
+                        <option value="Formals">Formals</option>
+                        <option value="Casuals">Casuals</option>
+                        <option value="Western">Western</option>
+                        <option value="Ethnic">Ethnic</option>
+                        <option value="Others">Others</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                    <label for="message">
+                        Message / Requirements
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us what you are looking for..."></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn btn-primary full-width">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="year"></span> Branded Factory.
+                All Rights Reserved.
+            </p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="small-note">
+                Demo Catalog Website – Frontend Only
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close-modal">×</span>
+
+            <div class="modal-body">
+
+                <div class="modal-img">
+                    <img id="modal-image" src="" alt="Product Image">
+                </div>
+
+                <div class="modal-details">
+
+                    <span id="modal-category" class="badge">
+                        Category
+                    </span>
+
+                    <h2 id="modal-title">Product Name</h2>
+
+                    <p id="modal-price" class="price">₹0</p>
+
+                    <p id="modal-desc">
+                        Product description goes here.
+                    </p>
+
+                    <div class="modal-sizes">
+
+                        <strong>Available Sizes:</strong>
+
+                        <div id="modal-sizes-list" class="sizes-container">
+                            <!-- Sizes injected here -->
+                        </div>
+
+                    </div>
+
+                    <a
+                        href="#"
+                        id="modal-whatsapp-btn"
+                        class="btn btn-whatsapp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Order on WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
